@@ -13,24 +13,29 @@
 
     <?php
     echo "<h3> Soal 1 </h3>";
-    /*          
-        SOAL NO 1
-        Kelompokkan nama-nama di bawah ini ke dalam Array.
-        Kids : "Mike", "Dustin", "Will", "Lucas", "Max", "Eleven" 
-        Adults: "Hopper", "Nancy",  "Joyce", "Jonathan", "Murray"
-    */
+    /* 
+            SOAL NO 1
+            Kelompokkan nama-nama di bawah ini ke dalam Array.
+            Kids : "Mike", "Dustin", "Will", "Lucas", "Max", "Eleven" 
+            Adults: "Hopper", "Nancy",  "Joyce", "Jonathan", "Murray"
+        */
     $kids = ["Mike", "Dustin", "Will", "Lucas", "Max", "Eleven"];
     $adults = ["Hopper", "Nancy", "Joyce", "Jonathan", "Murray"];
 
+    // Menampilkan isi Soal 1 persis seperti format print_r standar
+    print_r($kids);
+    echo "<br>";
+    print_r($adults);
+
     echo "<h3> Soal 2</h3>";
-    /*          
-        SOAL NO 2
-        Tunjukkan panjang Array di Soal No 1 dan tampilkan isi dari masing-masing Array.
-    */
+    /* 
+            SOAL NO 2
+            Tunjukkan panjang Array di Soal No 1 dan tampilkan isi dari masing-masing Array.
+        */
     echo "Cast Stranger Things: ";
     echo "<br>";
     
-    echo "Total Kids: " . count($kids); 
+    echo "Total Kids: " . count($kids);
     echo "<br>";
     echo "<ol>";
     echo "<li> $kids[0] </li>";
@@ -41,7 +46,7 @@
     echo "<li> $kids[5] </li>";
     echo "</ol>";
 
-    echo "Total Adults: " . count($adults); 
+    echo "Total Adults: " . count($adults);
     echo "<br>";
     echo "<ol>";
     echo "<li> $adults[0] </li>";
@@ -51,11 +56,12 @@
     echo "<li> $adults[4] </li>";
     echo "</ol>";
 
+    echo "<h3> Soal 3</h3>";
     /*
-        SOAL No 3
-        Susun data-data berikut ke dalam bentuk Asosiatif Array didalam Array Multidimensi
+            SOAL No 3
+            Susun data-data berikut ke dalam bentuk Asosiatif Array didalam Array Multidimensi
     */
-    $characters = [
+    $bio = [
         [
             "Name" => "Will Byers",
             "Age" => 12,
@@ -83,7 +89,7 @@
     ];
 
     echo "<pre>";
-    print_r($characters);
+    print_r($bio);
     echo "</pre>";
     ?>
 </body>
